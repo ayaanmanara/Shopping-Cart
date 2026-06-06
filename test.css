@@ -1,0 +1,23 @@
+body{
+    background-color: azure;
+    margin: 0;
+}
+nav{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    align-items: center;
+    padding: 20px;
+    background-color: beige;
+    border: 1px solid black;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    background-color: bisque;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 1px solid black;
+}
